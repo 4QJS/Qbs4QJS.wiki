@@ -1,5 +1,5 @@
 
-The `TemporaryDir` class creates a unique directory for temporary use.
+The `TemporaryDir` class manages a unique directory for temporary use.
 
 ## Available Operations[](#available-operations "Direct link to this headline")
 
