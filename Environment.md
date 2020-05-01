@@ -1,5 +1,12 @@
 The `Environment` object offers access to the system environment or process environment.
 
+## Example
+
+```js
+const env = Environment.currentEnv()
+console.log(env)
+```
+
 ## Available Operations[](#available-operations "Direct link to this headline")
 
 ### currentEnv[](#currentenv "Direct link to this headline")
