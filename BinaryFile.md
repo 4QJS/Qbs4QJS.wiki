@@ -1,5 +1,13 @@
 The `BinaryFile` class allows you to read from and write into binary files.
 
+## Example
+
+```js
+const f1 = new BinaryFile('./good.bin', BinaryFile.WriteOnly)
+f1.write('o hai!')
+```
+
+
 ### OpenMode[](#binaryfile-openmode "Direct link to this headline")
 
 ```js
