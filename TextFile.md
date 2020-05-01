@@ -1,5 +1,12 @@
 The `TextFile` class allows you to read from and write into text files.
 
+## Example
+
+```js
+const f1 = new TextFile('./README.md')
+console.log(f1.readAll())
+```
+
 ### TextFile.OpenMode[](#textfile-openmode "Direct link to this headline")
 
 ```js
