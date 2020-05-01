@@ -18,7 +18,7 @@ List of modes that a file may be opened in.
 
 The OpenMode values can be combined with the bitwise or operator.
 
-## Available operations[](#available-operations "Direct link to this headline")
+## Available Operations[](#available-operations "Direct link to this headline")
 
 ### Constructor[](#constructor "Direct link to this headline")
 
