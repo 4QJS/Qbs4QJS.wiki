@@ -1,5 +1,11 @@
 The `FileInfo` object offers various operations on file paths, such as turning absolute paths into relative ones, splitting a path into its components, and so on.
 
+## Example
+
+```js
+console.log(FileInfo.joinPaths('cool', 'story', 'bro.txt'))
+```
+
 ## Available Operations[](#available-operations "Direct link to this headline")
 
 ### baseName[](#basename "Direct link to this headline")
