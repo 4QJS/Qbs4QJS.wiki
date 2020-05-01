@@ -1,5 +1,11 @@
 The `File` object offers limited access to the file system for operations such as copying or removing files.
 
+## Example
+
+```js
+console.log(File.lastModified('README.md'))
+```
+
 ## Available Operations[](#available-operations "Direct link to this headline")
 
 ### copy[](#copy "Direct link to this headline")
