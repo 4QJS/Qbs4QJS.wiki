@@ -1,5 +1,17 @@
 The `Process` class allows you to start processes, track their output, and so on.
 
+## Example
+
+```js
+const ls = new Process()
+ls.start('ls', ['-al', '/tmp/'])
+ls.waitForFinished()
+const c = ls.exitCode()
+const o = ls.readStdOut()
+ls.close()
+console.log(c, o)
+```
+
 ## Available Operations[](#available-operations "Direct link to this headline")
 
 ### Constructor[](#constructor "Direct link to this headline")
