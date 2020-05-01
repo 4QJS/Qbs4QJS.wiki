@@ -1,5 +1,14 @@
-
 The `TemporaryDir` class manages a unique directory for temporary use.
+
+## Example
+
+```js
+const tempDir = new TemporaryDir()
+console.log(tempDir.path())
+if (!tempDir.remove()){
+  console.log('Could not remove temp-dir')
+}
+```
 
 ## Available Operations[](#available-operations "Direct link to this headline")
 
